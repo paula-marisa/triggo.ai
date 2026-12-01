@@ -1,5 +1,8 @@
 # Teste Técnico – Programa Trainee triggo.ai de Excelência em Engenharia de Dados e DataOps 2025
 
+**Portfolio summary / Resumo:** Desafio técnico de aprendizagem com dados públicos de comércio eletrónico. No código Python exportado do notebook encontram-se Pandas, NumPy, Matplotlib, Seaborn e scikit-learn, incluindo Random Forest e K-means. As perguntas abaixo descrevem os objetivos do desafio; não constituem por si só prova de resultados ou métricas de desempenho. O requirements.txt inclui dependências adicionais que não são necessariamente utilizadas no código.
+
+
 ## Objetivo
 
 Analisar o conjunto de dados históricos de vendas (Olist Brazilian E-commerce) para extrair insights de negócio e construir dashboards interativos que apoiem decisões estratégicas.
